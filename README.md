@@ -1,3 +1,4 @@
 ![About](./about.svg)
 
-<img src="your-typing-svg-url" alt="Akshaj Sharma - Aspiring programmer in Maryland" />
+
+<img src="./about.svg" alt="Akshaj Sharma - Aspiring programmer in Maryland" />
