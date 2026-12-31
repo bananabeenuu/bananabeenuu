@@ -1,16 +1,1 @@
-<p align="center">
-  <img src="https://vercel.app" />
-</p>
-
-<p align="center">
-  <img src="https://demolab.com" alt="Typing SVG" />
-</p>
-
-<p align="center">
-  <img src="https://vercel.app" height="165" />
-  <img src="https://vercel.app" height="165" />
-</p>
-
-<p align="center">
-  <img src="https://vercel.app" />
-</p>
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fredoka&weight=600&pause=1000&color=F0F700&width=435&lines=Hi!+I'm+bananabeenu;High+School+Student+%26+Developer;Currently+coding+in+Java)](https://git.io/typing-svg)
