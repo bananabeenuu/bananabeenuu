@@ -1,1 +1,1 @@
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fredoka&weight=600&pause=1000&color=F0F700&width=435&lines=Hi!+I'm+bananabeenu;High+School+Student+%26+Developer;Currently+coding+in+Java)](https://git.io/typing-svg)
+https://capsule-render.vercel.app/api?type=waving&height=220&color=0%3A161B22%2C100%3AD4A017&section=header&reversal=false&text=Bananabeenu&textBg=false&fontColor=FFFFFF&fontSize=70&fontAlign=50&fontAlignY=50&animation=twinkling&rotate=0&strokeWidth=0&descSize=20&descAlign=50&descAlignY=60
